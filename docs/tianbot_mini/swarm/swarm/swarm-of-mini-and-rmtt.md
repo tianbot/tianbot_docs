@@ -30,7 +30,7 @@
 
 ### 1.  给 Tianbot Mini 进行配网
 
-参考[使用 Tianbot Studio 工具给 tianbot mini 机器人配置网络](https://docs.tianbot.com/tianbot_mini/swarm/swarm/tianbot_studio)
+参考[使用 Tianbot Studio 工具给 天宝机器人配置网络](https://docs.tianbot.com/tianbot_mini/swarm/swarm/tianbot_studio)
 
 然后在`Tianbot_Studio`工具中将 `tianbot_mini` 机器人的里程计重置为`(0, 0)`，双轮离地，将车头朝向`DJI`图标的右手边，不要挡住`DJI`图标
 
@@ -42,19 +42,19 @@
 发送`getodom \r\n`
 ![](https://tianbot-pic.oss-cn-beijing.aliyuncs.com/tianbot-pic/Tianbot-Doc/tianbotmini/getodom.png)
 
-### 2. 扫描一下 tianbot mini 当前 IP
+### 2. 扫描一下 Tianbot Mini 当前 IP
 
 ```bash
 roscd abc_swarm/nodes && python3 tianbot_mini_scan_ip.py 
 ```
- 在输出中此时连接到路由器后被分配的 IP 地址，确认tianbot mini 已上线，成功连接到路由器，连接上时状态显示灯会由红色（AP模式）->蓝色（STA模式），如果未连接上，重复上述步骤，或者更换目标WIFI热点（2.4G频段的）
+ 在输出中此时连接到路由器后被分配的 IP 地址，确认Tianbot Mini 已上线，成功连接到路由器，连接上时状态显示灯会由红色（AP模式）->蓝色（STA模式），如果未连接上，重复上述步骤，或者更换目标WIFI热点（2.4G频段的）
 
 ### 3. 在夜光地图和挡板环境中建图
 
 运行 建图节点，建立当前围挡场地的栅格地图，以供下一步amcl 定位
 
 ::: tip 关键点
-tianbot mini 的放置方向应该要与`RMTT 夜光地图`的`X轴`的正方向保持一致，`mini`的车头应该要与`夜光地图X轴`的方向一致，同时位置点应该坐落在`DJI`图标上
+Tianbot Mini 的放置方向应该要与`RMTT 夜光地图`的`X轴`的正方向保持一致，`mini`的车头应该要与`夜光地图X轴`的方向一致，同时位置点应该坐落在`DJI`图标上
 :::
 
 ![](https://tianbot-pic.oss-cn-beijing.aliyuncs.com/tianbot-pic/Tianbot-Doc/swarm/grid_map_dji_align.png)
@@ -77,10 +77,10 @@ roslaunch tianbot_mini map_save.launch    # 保存栅格地图
 ```
    
 ### 4. 添加关键TF静态变换
-启动tianbot mini的驱动 + 添加一个/map 到 /tianbot_mini/map 的两个参考坐标系静态坐标变换关系\
+启动Tianbot Mini的驱动 + 添加一个/map 到 /tianbot_mini/map 的两个参考坐标系静态坐标变换关系\
 
 ::: info 注意
-tianbot mini 的放置方向应该要与刚才建图时保持一致
+Tianbot Mini 的放置方向应该要与刚才建图时保持一致
 :::
 
 #### 手动发布从 `/map`  到 `tianbot_mini/map` 的TF变化
@@ -98,10 +98,10 @@ roslaunch tianbot_mini demo_amcl.launch
 
 ### 5. 运行PID跟随节点
 
-通过简单的PID 位置控制，使得`tianbot mini 机器人`跟随 `RMTT 无人机`进行运动
+通过简单的PID 位置控制，使得`天宝机器人`跟随 `RMTT 无人机`进行运动
 
 - 位置误差的来源为TF变换
-- 被控对象是`tianbot mini`
+- 被控对象是`Tianbot Mini`
 - 参考追踪对象是`RMTT`
 
 

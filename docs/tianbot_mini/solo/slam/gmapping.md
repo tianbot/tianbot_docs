@@ -18,7 +18,7 @@
 ![](https://tianbot-pic.oss-cn-beijing.aliyuncs.com/tianbot-pic/Tianbot-Doc202310311510279.webp)
 
 ## 开启底盘驱动
-1. 打开终端输入以下命令：运行迷你机器人驱动
+1. 打开终端输入以下命令：运行天宝机器人驱动
 ```shell
 roslaunch tianbot_mini bringup.launch
 ```

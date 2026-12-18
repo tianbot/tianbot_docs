@@ -31,7 +31,7 @@ roslaunch tianbot_mini demo_slam.launch
 ```
 或者分布进行
 
-打开终端输入以下命令：运行迷你机器人驱动
+打开终端输入以下命令：运行天宝机器人驱动
 ```shell
 roslaunch tianbot_mini bringup.launch
 ```
