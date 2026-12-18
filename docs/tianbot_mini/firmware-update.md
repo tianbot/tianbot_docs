@@ -5,12 +5,12 @@
 ### 硬件准备工作
 
 1. 确保迷机器人双轮空悬不会在桌子上乱跑
-2. 确保迷你机器人正确配置网络，且连接到可以访问Internet的网络
-3. 确保迷你机器人用数据线连接到使用ROS2GO启动的电脑
+2. 确保天宝机器人正确配置网络，且连接到可以访问Internet的网络
+3. 确保天宝机器人用数据线连接到使用ROS2GO启动的电脑
 
 ### 软件准备工作
 
-打开`Arduino`，在工具中选择迷你机器人对应的串口
+打开`Arduino`，在工具中选择天宝机器人对应的串口
 
 ![](https://tianbot-pic.oss-cn-beijing.aliyuncs.com/tianbot-pic/Tianbot-Doc202310211427202.webp)
 
@@ -34,7 +34,7 @@ fwupload api.tianbot.com /ota
 
 2. 如果提示`no update`，则当前版本为最新固件
 
-3. 如果提示`You need to connect Internet first`，需要配置迷你机器人网络可以正常连接外网，请查看开发进阶-连接外网章节。
+3. 如果提示`You need to connect Internet first`，需要配置天宝机器人网络可以正常连接外网，请查看开发进阶-连接外网章节。
 :::
 
 ## 软件更新

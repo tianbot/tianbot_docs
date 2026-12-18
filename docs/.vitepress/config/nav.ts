@@ -12,7 +12,7 @@ export const nav: DefaultTheme.Config['nav'] = [
                     { text: 'TOM', link: '/tianbot/' },
                     { text: 'TIANROVER', link: '/tianrover/' },
                     { text: 'TIANRACER', link: '/tianracer/' },
-                    { text: 'TIANBOT MINI', link: '/tianbot_mini/' },
+                    { text: '天宝机器人（Tianbot Mini）', link: '/tianbot_mini/' },
                     { text: 'ROBOMASTER TT', link: '/rmtt/' },
                 ],
             },

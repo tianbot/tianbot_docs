@@ -26,7 +26,7 @@ roslaunch tianbot_mini lidar.launch          # 单独驱动激光雷达
 
 ### 网页遥控
 
-迷你机器人开机后使用电脑/手机等连接到TBMINI-XXXX热点后，可以打开浏览器访问[tianbot_mini.local/joystick](http://tianbot_mini.local/joystick)进行遥控控制，点击按键切换不同模式。
+天宝机器人开机后使用电脑/手机等连接到TBMINI-XXXX热点后，可以打开浏览器访问[tianbot_mini.local/joystick](http://tianbot_mini.local/joystick)进行遥控控制，点击按键切换不同模式。
 
 - 智能模式（ROS），默认是这个模式，系统状态指示灯为绿色，此模式我们可以控制小车移动建图，如果上位机未运行ROS节点，此模式下网页控制小车移动会卡顿；
 - 遥控模式（WEB），系统状态指示灯变为白色，此模式相当于遥控小车，我们可以拖动摇杆控制机器人运动。

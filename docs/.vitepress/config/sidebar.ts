@@ -9,7 +9,7 @@ type ProductSidebarName =
   | 'TOM'
   | 'TIANRACER'
   | 'TIANROVER'
-  | 'TIANBOT MINI'
+  | '天宝机器人（Tianbot Mini）'
   | 'ROBOMASTER TT'
   | 'ABC Swarm'
   | 'Tianbot Studio';
@@ -19,7 +19,7 @@ const productSidebarPrefixes: Record<string, ProductSidebarName> = {
   '/tianbot/': 'TOM',
   '/tianracer/': 'TIANRACER',
   '/tianrover/': 'TIANROVER',
-  '/tianbot_mini/': 'TIANBOT MINI',
+  '/tianbot_mini/': '天宝机器人（Tianbot Mini）',
   '/rmtt/': 'ROBOMASTER TT',
   '/abc_swarm/': 'ABC Swarm',
   '/tianbot_studio/': 'Tianbot Studio',
@@ -685,7 +685,7 @@ export const sidebar: DefaultTheme.Config['sidebar'] = {
           },
           {
             //分组标题 4
-            text: 'TIANBOT MINI',
+            text: '天宝机器人（Tianbot Mini）',
             collapsed: false,
             link: '/tianbot_mini/',
             items: [
@@ -794,8 +794,8 @@ export const sidebar: DefaultTheme.Config['sidebar'] = {
                       { text: '第二台机器人多机模式的配置', link: '/tianbot_mini/swarm/swarm/2nd-wifi-config' },
                       { text: '两台机器人的联动', link: '/tianbot_mini/swarm/swarm/cooperate-of-two-robot' },
                       { text: '仿真与实体之间的联动', link: '/tianbot_mini/swarm/swarm/cooperate-of-sim2real' },
-                      { text: 'tianbot mini 与 tianbot mini 协同', link: '/tianbot_mini/swarm/swarm/swarm-of-mini-and-mini' },
-                      { text: 'tianbot mini 与 rmtt 的空地协同', link: '/tianbot_mini/swarm/swarm/swarm-of-mini-and-rmtt' },
+                      { text: '天宝机器人多机协同', link: '/tianbot_mini/swarm/swarm/swarm-of-mini-and-mini' },
+                      { text: '天宝机器人与 RoboMaster TT 空地协同', link: '/tianbot_mini/swarm/swarm/swarm-of-mini-and-rmtt' },
                       { text: 'mini 与 rmtt 的协同救援、物资递送任务', link: '/tianbot_mini/swarm/swarm/collaborative_rescue_and_material_delivery' },
                     ],
                   },
